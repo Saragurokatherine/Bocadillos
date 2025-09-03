@@ -1,0 +1,212 @@
+ /* Estilos generales */
+ * {
+      margin: 02px;
+
+      padding: 0;
+      box-sizing:content-box;
+      border: none;
+      outline: none;
+
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      }
+
+ body {
+      line-height: 1.6;
+      padding: 30px;
+      background: #f9f9f9;
+
+      color: #333;
+
+ }
+
+ header {
+
+      background: linear-gradient(135deg, #f39c12, #d35400);
+
+      border-bottom: 5px solid #e67e22;
+
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+    
+      color: white;
+
+      text-shadow: 3px 3px 2px rgba(0,0,0,0.5);
+
+      padding: 10px 0;
+
+      position: relative;
+      text-align: center;
+
+
+
+ }
+
+ header h1 {
+      margin: 0;
+      padding: 0;
+      border: none;
+      outline: none;
+
+      font-size: 2rem;
+}
+
+nav {
+
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      position: relative;
+      
+
+
+}
+
+nav a {
+      position: relative;
+      
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+
+      color: white;
+
+      text-decoration: none;
+
+      margin: 0 15px;
+
+      font-weight: bold;
+
+      transition: color 0.3s;
+
+}
+
+ nav a:hover {
+
+      transform: translateY(-2px);
+
+      z-index: 3;
+      color: #ffeaa7;
+
+
+}
+    nav a:focus {
+      outline: 2px solid #ffeaa7;
+}
+
+
+
+/* Secciones */
+section {
+      padding: 50px 20px;
+      background: white;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+ }
+
+ section h2 {
+      margin-bottom: 20px;
+      color: #d35400;
+}
+
+.content {
+      max-width: 900px;
+      margin: auto;
+}
+
+img {
+      max-width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 15px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+ /* Botón siguiente página */
+ .next-btn {
+     
+      display: inline-block;
+
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #e67e22;
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      transition: 0.3s;
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+      position: relative;
+
+
+}
+ .next-btn:hover {
+      background: #d35400;
+}
+
+ /* Footer */
+ footer {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+}
+
+footer p {
+      margin: 5px 0;
+}
+
+footer a {
+      color: #f39c12;
+      text-decoration: none;
+      margin: 0 10px;
+}
+
+footer a:hover {
+      text-decoration: underline;
+}
+
+/* Responsivo */
+    @media (max-width: 768px) {
+        header h1 {
+          font-size: 1.5rem;
+        }  
+} 
+
+nav a {
+      display: block;
+      margin: 5px 0;
+}
+
+section {
+        padding: 30px 15px;
+}
+
+.content {
+            padding: 0 10px;
+}       
+
+footer {
+          padding: 10px 0;
+}
+footer h2 {
+      margin: 0;
+      font-size: 1.5rem;
+}  
+.QuienesSomos {
+      margin: 0;
+      font-size: 1.5rem;
+}
+.QuienesSomos {
+      /* Estilos específicos para la sección "¿Quiénes somos?" */
+      background: #f9f9f9;
+
+      padding: 20px;
+
+      border: 1px solid #eee;
+
+      border-radius: 10px;
+
+      box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
